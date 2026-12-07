@@ -1,0 +1,9 @@
+# Simulated users. Managers see only their brands; the CEO sees everything.
+anna:
+  role: manager
+  brands: [Diesel, Levi's]
+ben:
+  role: manager
+  brands: [Carhartt]
+ceo:
+  role: ceo
